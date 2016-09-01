@@ -1,1 +1,1 @@
-[[https://www.dropbox.com/home/Real%20Time%20Big%20Data%20Analytics?preview=A1.PNG]]
+[[https://github.com/AkhileshGattu/Real-Time-Assignments/blob/master/Documentation/LabAssignment1.docx]]
