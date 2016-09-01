@@ -1,1 +1,1 @@
-[[https://github.com/AkhileshGattu/Real-Time-Assignments/blob/master/Documentation/LabAssignment1.docx]]
+[[https://github.com/AkhileshGattu/Real-Time-Assignments/tree/master/Documentation]]
