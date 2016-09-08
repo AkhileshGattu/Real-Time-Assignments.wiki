@@ -24,3 +24,6 @@ The count action in spark returns the number of elements in the dataset.
 **Screen Shots:**
 
 [[https://github.com/AkhileshGattu/Real-Time-Assignments/blob/master/LabAssignment2/Documentation/Input.JPG]]
+
+
+[[https://github.com/AkhileshGattu/Real-Time-Assignments/blob/master/LabAssignment2/Documentation/LabAssignment2.JPG]]
