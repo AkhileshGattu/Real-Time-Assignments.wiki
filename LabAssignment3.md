@@ -10,4 +10,4 @@
 
 **Screenshots:**
 
-https://github.com/AkhileshGattu/Real-Time-Assignments/blob/master/LabAssignment3/Documentation/1_0.06758130081300813.jpg
+[[https://github.com/AkhileshGattu/Real-Time-Assignments/blob/master/LabAssignment3/Documentation/1_0.06758130081300813.jpg]]
